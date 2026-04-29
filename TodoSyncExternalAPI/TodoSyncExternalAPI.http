@@ -1,0 +1,6 @@
+@TodoSyncExternalAPI_HostAddress = http://localhost:5044
+
+GET {{TodoSyncExternalAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

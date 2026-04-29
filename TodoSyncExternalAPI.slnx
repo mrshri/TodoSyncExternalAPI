@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="TodoSyncExternalAPI.Application/TodoSyncExternalAPI.Application.csproj" />
+  <Project Path="TodoSyncExternalAPI.Domain/TodoSyncExternalAPI.Domain.csproj" />
+  <Project Path="TodoSyncExternalAPI.Infrastructure/TodoSyncExternalAPI.Infrastructure.csproj" />
+  <Project Path="TodoSyncExternalAPI/TodoSyncExternalAPI.csproj" />
+</Solution>
